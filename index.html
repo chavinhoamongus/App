@@ -15,11 +15,11 @@ p{color:#8c8c8c}
 <body>
 <main>
 <h1>ChavinhoMODS</h1>
-<a href="https://github.com/gabrielgadelhaa11-arch/App/releases/latest/download/ChavinhoMODS.apk">Baixar para Android</a>
+<a href="https://github.com/ChavinhoMods/App/releases/latest/download/ChavinhoMODS.apk">Baixar para Android</a>
 <p id="v">Sempre a versão mais nova.</p>
 </main>
 <script>
-fetch("https://api.github.com/repos/gabrielgadelhaa11-arch/App/releases/latest")
+fetch("https://api.github.com/repos/ChavinhoMods/App/releases/latest")
   .then(r => r.ok ? r.json() : null)
   .then(r => { if (r) document.getElementById("v").textContent = "Versão " + r.tag_name; })
   .catch(() => {});
